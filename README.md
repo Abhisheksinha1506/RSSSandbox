@@ -2,6 +2,9 @@
 
 A comprehensive toolkit for RSS developers and publishers to test, validate, and optimize their feeds.
 
+
+![RSSSandbox Architecture](docs/architecture.svg)
+
 ## Features
 
 1. **RSS Spec & Linter Docs** - Interactive specification documentation with live linting for RSS, Atom, and JSON Feed formats
