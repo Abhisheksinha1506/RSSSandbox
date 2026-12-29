@@ -21,52 +21,47 @@
       .wire { stroke: #60a5fa; stroke-width: 2.2; fill: none; marker-end: url(#arrow); }
     </style>
   </defs>
-
   <rect width="1200" height="575" fill="url(#bg)"/>
   <text x="50" y="50" class="title">RSSSandbox</text>
-  <text x="50" y="74" class="subtitle">RSS Developer Suite — toolkit to test, validate and preview RSS/Atom/JSON feeds across reader templates, with </text>
+  <text x="50" y="74" class="subtitle">RSS Developer Suite — toolkit to test, validate and preview RSS/Atom/JSON feeds across reader templates, </text>
   <rect x="855" y="32" width="104" height="26" class="pill"/><text x="907" y="49" text-anchor="middle" class="pill-text">TypeScript</text><rect x="969" y="32" width="84" height="26" class="pill"/><text x="1011" y="49" text-anchor="middle" class="pill-text">Shell</text><rect x="1063" y="32" width="84" height="26" class="pill"/><text x="1105" y="49" text-anchor="middle" class="pill-text">CSS</text>
-
   <text x="50" y="114" class="section">How It Works (80% Human Overview)</text>
   <rect x="50" y="130" width="250" height="175" class="card"/>
-  <text x="70" y="160" class="card-title">1. Browser Entry</text>
-  <text x="70" y="186" class="human">Loads the web app UI,</text>
-  <text x="70" y="207" class="human">canvas/DOM layout, and</text>
-  <text x="70" y="228" class="human">user controls.</text>
-  <text x="70" y="284" class="tech">package.json • package.json</text><rect x="334" y="130" width="250" height="175" class="card"/>
-  <text x="354" y="160" class="card-title">2. App / Game Logic</text>
-  <text x="354" y="186" class="human">Runs interactive state,</text>
-  <text x="354" y="207" class="human">loop/events, and core</text>
-  <text x="354" y="228" class="human">rules in client code.</text>
-  <text x="354" y="284" class="tech">frontend (52), backend (36)</text><rect x="618" y="130" width="250" height="175" class="card"/>
-  <text x="638" y="160" class="card-title">3. Assets &amp; Styling</text>
-  <text x="638" y="186" class="human">Applies stylesheets, sprites,</text>
-  <text x="638" y="207" class="human">audio, or static data</text>
-  <text x="638" y="228" class="human">from project folders.</text>
-  <text x="638" y="284" class="tech">.ts (40), .tsx (34), .json (</text><rect x="902" y="130" width="250" height="175" class="card"/>
-  <text x="922" y="160" class="card-title">4. Build &amp; Runtime</text>
-  <text x="922" y="186" class="human">Runs directly in browser</text>
-  <text x="922" y="207" class="human">or via Node/Vite bundler</text>
-  <text x="922" y="228" class="human">and package scripts.</text>
-  <text x="922" y="284" class="tech">Vanilla JS/HTML</text>
+  <text x="70" y="160" class="card-title">1. Entry &amp; Interface</text>
+  <text x="70" y="186" class="human">Starts via package.json • feedPar</text>
+  <text x="70" y="207" class="human">and initializes app/runtime</text>
+  <text x="70" y="228" class="human">configuration.</text>
+  <text x="70" y="284" class="tech">package.json • feedParser.ts</text><rect x="334" y="130" width="250" height="175" class="card"/>
+  <text x="354" y="160" class="card-title">2. Core Code Modules</text>
+  <text x="354" y="186" class="human">Executes primary logic:</text>
+  <text x="354" y="207" class="human">LRUCache, estimateFeedSize</text>
+  <text x="354" y="228" class="human">across project modules.</text>
+  <text x="354" y="284" class="tech">2 key symbols found</text><rect x="618" y="130" width="250" height="175" class="card"/>
+  <text x="638" y="160" class="card-title">3. State &amp; Integrations</text>
+  <text x="638" y="186" class="human">Connects to storage, UI,</text>
+  <text x="638" y="207" class="human">or libs: React, WebSocket.</text>
+  <text x="638" y="284" class="tech">React, WebSocket</text><rect x="902" y="130" width="250" height="175" class="card"/>
+  <text x="922" y="160" class="card-title">4. Audit &amp; Safeguards</text>
+  <text x="922" y="186" class="human">Tests: Yes • CI: Missing</text>
+  <text x="922" y="207" class="human">Finding: No CI/CD workflow (.gi</text>
+  <text x="922" y="228" class="human">(99 files, 0.7 MB)</text>
+  <text x="922" y="284" class="tech">Deep Code Audit</text>
   <path d="M 300 218 L 330 218" class="wire"/><path d="M 584 218 L 614 218" class="wire"/><path d="M 868 218 L 898 218" class="wire"/>
-
   <path d="M 390 305 L 390 362" class="wire"/>
   <path d="M 600 305 L 600 362" class="wire"/>
   <path d="M 975 305 L 975 362" class="wire"/>
-
-  <text x="50" y="348" class="section">Technical Foundation (20% Under the Hood)</text>
+  <text x="50" y="348" class="section">Technical Foundation &amp; Deep Audit (20% Under the Hood)</text>
   <rect x="50" y="366" width="350" height="165" class="card-hero"/>
-  <text x="72" y="398" class="card-title">Key Entrypoints</text>
-  <text x="72" y="426" class="human">• Primary: package.json • package.json</text>
-  <text x="72" y="448" class="human">• Branch: main</text>
-  <text x="72" y="504" class="tech">4 build/entry files</text><rect x="425" y="366" width="350" height="165" class="card-hero"/>
-  <text x="447" y="398" class="card-title">Folder Structure</text>
-  <text x="447" y="426" class="human">• Top: frontend (52), backend (36)</text>
-  <text x="447" y="448" class="human">• Root files: 6</text>
-  <text x="447" y="504" class="tech">3 top-level dirs</text><rect x="800" y="366" width="350" height="165" class="card-hero"/>
-  <text x="822" y="398" class="card-title">Repository Scale</text>
-  <text x="822" y="426" class="human">• Total sampled: 98 files</text>
-  <text x="822" y="448" class="human">• Visibility: Public</text>
-  <text x="822" y="504" class="tech">0.7 MB • TypeScript, Shell, CSS</text>
+  <text x="72" y="398" class="card-title">Discovered Symbols</text>
+  <text x="72" y="426" class="human">• LRUCache, estimateFeedSize</text>
+  <text x="72" y="448" class="human">• Routes/APIs: 0</text>
+  <text x="72" y="504" class="tech">Stack: TypeScript, Shell, CSS</text><rect x="425" y="366" width="350" height="165" class="card-hero"/>
+  <text x="447" y="398" class="card-title">Dependencies &amp; Infra</text>
+  <text x="447" y="426" class="human">• Integrations: React, WebSocket</text>
+  <text x="447" y="448" class="human">• Docker: No • CI: No</text>
+  <text x="447" y="504" class="tech">4 top-level dirs</text><rect x="800" y="366" width="350" height="165" class="card-hero"/>
+  <text x="822" y="398" class="card-title">Audit Findings</text>
+  <text x="822" y="426" class="human">• No CI/CD workflow (.github/workflows)</text>
+  <text x="822" y="448" class="human">• No container/Dockerfile spec</text>
+  <text x="822" y="504" class="tech">99 files • 0.7 MB</text>
 </svg>
