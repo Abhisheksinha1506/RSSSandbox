@@ -2,29 +2,14 @@
 
 A comprehensive toolkit for RSS developers and publishers to test, validate, and optimize their feeds.
 
-![RSSSandbox Architecture](docs/architecture.svg)
-
-<details>
-<summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
-
 ```mermaid
-flowchart TB
-    subgraph Entry["1. Entry & Interface (TypeScript/Shell)"]
-        UI["package.json, feedParser.ts"]
-    end
-    subgraph Core["2. Audited Code Modules"]
-        Logic["LRUCache, estimateFeedSize"]
-    end
-    subgraph Data["3. State, Assets & Integrations"]
-        Store["React, WebSocket"]
-        Audit["[AUDIT] No CI/CD workflow (.github/workflows)"]
-    end
-    UI -->|"Invokes / Events"| Logic
-    Logic -->|"Reads / Writes"| Store
-    Logic -.->|"Audit Finding"| Audit
+flowchart LR
+    UI["Next.js frontend<br/>frontend/"] --> API["Express API<br/>backend/src/server.ts"]
+    API --> Limit["Rate limiter"]
+    Limit --> Tools["Parse, validate, preview,<br/>convert, compare and more"]
+    Tools --> Feeds["RSS, Atom and JSON feeds"]
+    API --> Live["WebSocket and WebSub services"]
 ```
-
-</details>
 
 ## Features
 
